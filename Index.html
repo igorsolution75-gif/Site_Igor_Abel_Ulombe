@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Trabalho de Computadores no ensino </title>
+	<!-- Aqui utilizei o css dentro do meu directorio, inserindo estilo sde titulo e de todos 
+	os paragrafos -->
+ 	<style>
+ 		 body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background-color: #f4f4f9; }
+        header { background: #004080; color: white; padding: 1rem; text-align: center; border-radius: 8px; }
+        section { background: white; padding: 20px; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .modal { display: none; position: fixed; z-index: 1; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); }
+        .modal-content { background-color: white; margin: 15% auto; padding: 20px; width: 50%; border-radius: 10px; text-align: center; }
+        .btn-equipa { background: #004080; color: white; padding: 10px 20px; border: none; cursor: pointer; border-radius: 5px; }
+ 		h1 {
+ 			font-family: Arial, sans-serif;
+ 			color: blue;
+ 		}
+ 		h2 {
+ 			font-family: Arial, sans-serif;
+ 			color: #00c0ff;
+ 		}
+ 		p {
+ 			font-family: "times new roman", serif; color: #000000;
+ 		}
+ 	</style>
+ 	 <!-- Inserindo a biblioteca MathJax para fórmulas matemáticas -->
+    <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+</head>
+<body>
+<header style="background-color: blue;">
+	<!-- aqui vai os dados sobre o CABEÇALHO  -->
+	<nav>
+		<a href="#Sobre"> Trabalho de CE</a>
+
+	</nav>
+</header>
+<main style="background-color:yellow;">
+	<!-- Conteúdo principal descrição do trabalho -->
+	<h1>  Breve Consideração sobre o Trabalho </h1>
+	<p> Este trabalho foi orientado pelo professor de COMPUTADORES NO ENSINO, com fim de: </p>
+	 <ul>
+ 	<li> Exercitarmos </li>
+ 	<li> APlicarmos formulas som latex </li>
+ 	<li> Falar um pouco sobre nós </li>
+ 	<li>Nos vermos como programadores </li>
+ 
+ </ul>
+
+	
+<p> <h3>SObre mim  <a href="sobre_mim.html"> clique aqui</a>
+
+</p
+<p>
+     <h2> Inserindo  formula matematica </h2>
+     <string> Equação do segundo grau </string>
+     <p> \(ax^2 + bx + c = 0\). </p>
+         <string> Lei do Anulamento do Produto </string>
+    \[
+    x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+    \] 
+
+	 <ul></main>
+<footer style="background-color: red;"> 
+    <section style="text-align: center;">
+        <h2>Informações Pessoais</h2>
+        <button id="btnEquipa" class="btn-equipa">Ver dados</button>    
+    </section>
+
+    <!-- Estrutura da Janela Modal -->
+    <div id="modalEquipa" class="modal">
+        <div class="modal-content">
+            <span id="fecharModal" style="float:right; cursor:pointer; font-weight:bold;">&times;</span>
+            <h2>Dados do Autor</h2>
+            <p>Nome: Igor Ulombe</p>
+            <p>Número: 924765354</p>
+            <p>Turma: Matemática</p>
+        </div>
+    </div>
+
+ 
+
+    <!--  Ligação ao ficheiro JavaScript -->
+    <script src="index.js" defer></script>
+
+<!-- Conteúdo do Rodapé -->
+<p>VOlte sempre, teremos por aqui muitas novidades</p>
+</footer>
+</body>
+</html>
